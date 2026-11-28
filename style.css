@@ -1,0 +1,102 @@
+/* แก้ไขสีหลัก (โทนฟ้าทะเล) สำหรับโหมดสว่างได้ที่นี่ */
+:root {
+  --portfolio-accent: #1d7097;
+  --portfolio-accent-contrast: #ffffff;
+  --portfolio-accent-soft: rgba(29, 112, 151, 0.1);
+  --portfolio-accent-border: rgba(29, 112, 151, 0.28);
+}
+
+/* แก้ไขสีหลักสำหรับโหมดมืดได้ที่นี่ */
+[data-bs-theme="dark"] {
+  --portfolio-accent: #5bb5db;
+  --portfolio-accent-contrast: #082433;
+  --portfolio-accent-soft: rgba(91, 181, 219, 0.14);
+  --portfolio-accent-border: rgba(91, 181, 219, 0.34);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Noto Sans Thai", "Sarabun", "Leelawadee UI", "Tahoma", system-ui, -apple-system, sans-serif;
+  line-height: 1.7;
+}
+
+section[id] {
+  scroll-margin-top: 4.5rem;
+}
+
+.site-header {
+  border-top: 3px solid var(--portfolio-accent);
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus-visible {
+  color: var(--portfolio-accent);
+}
+
+.hero-panel {
+  background: linear-gradient(135deg, var(--portfolio-accent-soft), transparent 72%);
+  border: 1px solid var(--portfolio-accent-border);
+  border-left: 4px solid var(--portfolio-accent);
+}
+
+.section-eyebrow {
+  color: var(--portfolio-accent);
+  letter-spacing: 0.03em;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 3px;
+  margin-top: 0.5rem;
+  border-radius: 999px;
+  background-color: var(--portfolio-accent);
+}
+
+.accent-card {
+  border-color: var(--portfolio-accent-border);
+  border-top: 3px solid var(--portfolio-accent);
+}
+
+.accent-badge {
+  background-color: var(--portfolio-accent-soft);
+  color: var(--portfolio-accent);
+  border: 1px solid var(--portfolio-accent-border);
+  font-weight: 500;
+}
+
+.btn-accent {
+  background-color: var(--portfolio-accent);
+  border-color: var(--portfolio-accent);
+  color: var(--portfolio-accent-contrast);
+  font-weight: 500;
+}
+
+.btn-accent:hover,
+.btn-accent:focus-visible {
+  background-color: var(--portfolio-accent);
+  border-color: var(--portfolio-accent);
+  color: var(--portfolio-accent-contrast);
+  filter: brightness(0.92);
+}
+
+.contact-email-link {
+  color: var(--portfolio-accent);
+  text-decoration: none;
+}
+
+.contact-email-link:hover,
+.contact-email-link:focus-visible {
+  text-decoration: underline;
+}
+
+.theme-toggle-btn:hover,
+.theme-toggle-btn:focus-visible {
+  border-color: var(--portfolio-accent);
+  color: var(--portfolio-accent);
+  background-color: var(--portfolio-accent-soft);
+}
